@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Park Gymnasium · Emerald Elite</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    body { background: #121212; /* deep matte carbon */ }
+    /* glassmorphism */
+    .glass-nav {
+      background: rgba(18, 18, 18, 0.75);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(16, 185, 129, 0.25);
+    }
+    .glass-card {
+      background: rgba(30, 30, 30, 0.7);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(16, 185, 129, 0.2);
+      box-shadow: 0 15px 35px -8px rgba(0,0,0,0.9);
+    }
+    .glass-card-popular {
+      background: rgba(30, 30, 30, 0.8);
+      backdrop-filter: blur(8px);
+      border: 2px solid #10B981;
+      box-shadow: 0 0 30px rgba(16, 185, 129, 0.15);
+    }
+    /* neon emerald glow */
+    .glow-emerald {
+      box-shadow: 0 0 20px rgba(16, 185, 129, 0.35);
+      transition: all 0.2s ease;
+    }
+    .glow-emerald:hover {
+      box-shadow: 0 0 35px rgba(16, 185, 129, 0.65);
+      transform: translateY(-2px);
+    }
+    .btn-emerald {
+      background: linear-gradient(135deg, #059669, #10B981);
+      color: white;
+      font-weight: 700;
+      transition: 0.2s;
+      box-shadow: 0 0 18px rgba(16, 185, 129, 0.3);
+    }
+    .btn-emerald:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 30px rgba(16, 185, 129, 0.55);
+    }
+    .btn-whatsapp {
+      background: #25D366;
+      color: white;
+      font-weight: 700;
+      transition: 0.2s;
+      box-shadow: 0 0 18px rgba(37, 211, 102, 0.3);
+    }
+    .btn-whatsapp:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 30px rgba(37, 211, 102, 0.5);
+    }
+    .text-emerald { color: #10B981; }
+    .border-emerald { border-color: #10B981; }
+    .bg-emerald-soft { background: rgba(16, 185, 129, 0.08); }
+
+    .nav-link {
+      color: #e5e7eb;
+      font-weight: 500;
+      transition: 0.15s;
+    }
+    .nav-link:hover { color: #10B981; }
+
+    /* feature card */
+    .feature-card {
+      background: rgba(25, 25, 25, 0.7);
+      backdrop-filter: blur(4px);
+      border: 1px solid rgba(16, 185, 129, 0.2);
+      border-radius: 1.5rem;
+      padding: 1.75rem 1.25rem;
+      transition: 0.25s ease;
+    }
+    .feature-card:hover {
+      border-color: #10B981;
+      box-shadow: 0 0 25px rgba(16, 185, 129, 0.12);
+      transform: translateY(-4px);
+    }
+    .feature-icon {
+      width: 36px;
+      height: 36px;
+      stroke: #10B981;
+      stroke-width: 1.7;
+      fill: none;
+    }
+    .feature-card:hover .feature-icon {
+      stroke: #34D399;
+    }
+
+    /* hero background */
+    .hero-bg {
+      background-image: url('https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .trust-banner {
+      background: rgba(18, 18, 18, 0.8);
+      backdrop-filter: blur(4px);
+      border-top: 1px solid rgba(16, 185, 129, 0.2);
+      border-bottom: 1px solid rgba(16, 185, 129, 0.2);
+    }
+
+    /* sticky header */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+  </style>
+</head>
+<body class="text-white antialiased">
+
+  <!-- ========== STICKY HEADER ========== -->
+  <header class="sticky-nav glass-nav px-5 sm:px-8 lg:px-10 py-3 flex flex-wrap items-center justify-between">
+    <div class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+      <span class="text-white">PARK</span><span class="text-emerald"> GYMNASIUM</span>
+    </div>
+    <nav class="flex items-center space-x-4 sm:space-x-6 text-sm sm:text-base">
+      <a href="#" class="nav-link hidden sm:inline">Home</a>
+      <a href="#amenities" class="nav-link hidden sm:inline">Amenities</a>
+      <a href="#pricing" class="nav-link hidden sm:inline">Pricing</a>
+      <a href="#contact" class="nav-link hidden sm:inline">Contact</a>
+      <a href="tel:08697087642" class="btn-emerald font-bold px-5 py-2.5 rounded-full text-sm tracking-wide glow-emerald transition-all shadow-lg shadow-emerald-600/30">
+        Get Free Consultation
+      </a>
+    </nav>
+  </header>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 py-4">
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="relative mt-6 rounded-3xl overflow-hidden border border-emerald-500/20 bg-black/50 hero-bg bg-blend-overlay min-h-[440px] flex items-center">
+      <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/40 to-transparent"></div>
+      <div class="relative z-10 p-8 md:p-12 max-w-2xl">
+        <!-- UPDATED BADGE: 91+ GOOGLE REVIEWS -->
+        <div class="inline-block bg-emerald-900/40 text-emerald text-xs font-bold px-4 py-1.5 rounded-full border border-emerald-400/30 mb-4 tracking-wider">
+          ★ 91+ GOOGLE REVIEWS
+        </div>
+        <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-[1.1]">
+          <span class="text-white">SCULPT</span><br>
+          <span class="text-emerald">YOUR</span>
+          <span class="text-white">LEGACY</span>
+        </h1>
+        <p class="text-gray-300 max-w-md mt-4 text-sm md:text-base font-light">
+          Serampore's most trusted fitness destination. 4.5★ with 91+ authentic Google reviews.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-3">
+          <a href="tel:08697087642" class="btn-emerald inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-base font-bold">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.574 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call to Start Today
+          </a>
+          <a href="https://wa.me/918697087642?text=Hi%20Park%20Gymnasium%2C%20I%20want%20to%20know%20more%20about%20membership" target="_blank" class="btn-whatsapp inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full text-base font-bold">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== TRUST BAR BANNER ========== -->
+    <div class="trust-banner rounded-2xl flex flex-wrap items-center justify-center gap-6 sm:gap-12 py-4 px-6 mt-8 text-sm sm:text-base">
+      <div class="flex items-center gap-2">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="#10B981" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <span class="font-bold text-emerald">4.5/5 Stars on Google Maps</span>
+      </div>
+      <div class="w-px h-6 bg-emerald-500/20 hidden sm:block"></div>
+      <div class="flex items-center gap-2">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8"/><path d="M8 12h8"/></svg>
+        <span class="font-medium text-white/90">91+ Verified Google Reviews · Serampore's Choice</span>
+      </div>
+    </div>
+
+    <!-- ========== AMENITIES SECTION ========== -->
+    <section id="amenities" class="mt-14">
+      <div class="flex items-center gap-3 mb-6">
+        <h2 class="text-2xl sm:text-3xl font-bold"><span class="text-white">Premium</span> <span class="text-emerald">Amenities</span></h2>
+        <div class="h-px flex-1 bg-gradient-to-r from-emerald-600/40 to-transparent"></div>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- 1 -->
+        <div class="feature-card flex flex-col items-center text-center">
+          <svg class="feature-icon" viewBox="0 0 24 24"><path d="M6 4v16M18 4v16M6 12h12M6 8h12M6 16h12" stroke="currentColor" stroke-width="2"/><rect x="2" y="2" width="20" height="20" rx="2" stroke="currentColor" stroke-width="1.5"/></svg>
+          <span class="text-base font-semibold mt-3 text-white/95">Elite Strength Training</span>
+          <p class="text-xs text-gray-400 mt-1">Premium equipment for serious gains</p>
+        </div>
+        <!-- 2 -->
+        <div class="feature-card flex flex-col items-center text-center">
+          <svg class="feature-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="2"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4" stroke="currentColor" stroke-width="2"/><path d="M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" stroke="currentColor" stroke-width="1.8"/></svg>
+          <span class="text-base font-semibold mt-3 text-white/95">High-Cardio Zone</span>
+          <p class="text-xs text-gray-400 mt-1">State-of-the-art cardio machines</p>
+        </div>
+        <!-- 3 -->
+        <div class="feature-card flex flex-col items-center text-center">
+          <svg class="feature-icon" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2"/><path d="M12 3v8" stroke="currentColor" stroke-width="1.5"/></svg>
+          <span class="text-base font-semibold mt-3 text-white/95">Personalized Workout Plans</span>
+          <p class="text-xs text-gray-400 mt-1">Custom routines by expert coaches</p>
+        </div>
+        <!-- 4 -->
+        <div class="feature-card flex flex-col items-center text-center">
+          <svg class="feature-icon" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2" stroke="currentColor" stroke-width="2"/><path d="M12 10v4M9 12h6" stroke="currentColor" stroke-width="2"/></svg>
+          <span class="text-base font-semibold mt-3 text-white/95">Advanced Weight Lifting</span>
+          <p class="text-xs text-gray-400 mt-1">Olympic platforms & free weights</p>
+        </div>
+        <!-- 5 -->
+        <div class="feature-card flex flex-col items-center text-center">
+          <svg class="feature-icon" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="2"/><path d="M12 3v8" stroke="currentColor" stroke-width="1.5"/><path d="M12 14v3M12 19v2" stroke="currentColor" stroke-width="1.5"/></svg>
+          <span class="text-base font-semibold mt-3 text-white/95">Expert Fitness Trainers</span>
+          <p class="text-xs text-gray-400 mt-1">Certified & experienced coaches</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== MEMBERSHIP PRICING ========== -->
+    <section id="pricing" class="mt-14">
+      <h3 class="text-3xl font-bold text-center mb-2"><span class="text-white">Membership</span> <span class="text-emerald">Plans</span></h3>
+      <p class="text-center text-gray-400 text-sm mb-8">Choose your path to a stronger you</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Monthly -->
+        <div class="glass-card rounded-3xl p-7 flex flex-col border border-emerald-500/20">
+          <h4 class="text-xl font-semibold text-white">Monthly</h4>
+          <div class="mt-2 text-3xl font-extrabold text-emerald">₹1,899 <span class="text-sm font-light text-gray-400">/mo</span></div>
+          <ul class="mt-5 space-y-2 text-sm text-gray-300 flex-1">
+            <li class="flex items-center gap-2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Full gym access</li>
+            <li class="flex items-center gap-2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Group classes</li>
+            <li class="flex items-center gap-2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Locker rooms</li>
+          </ul>
+          <a href="tel:08697087642" class="mt-6 w-full text-center bg-emerald-soft border border-emerald-500/30 py-3 rounded-xl font-semibold text-white hover:bg-emerald-600 hover:text-black transition-all">Join Park Gym</a>
+        </div>
+
+        <!-- Quarterly (Most Popular) -->
+        <div class="glass-card-popular rounded-3xl p-7 flex flex-col relative shadow-2xl shadow-emerald-500/10">
+          <span class="absolute -top-3 left-6 bg-emerald-500 text-black text-xs font-black px-4 py-1 rounded-full uppercase tracking-wider">Most Popular</span>
+          <h4 class="text-xl font-semibold text-white">Quarterly</h4>
+          <div class="mt-2 text-3xl font-extrabold text-emerald">₹4,799 <span class="text-sm font-light text-gray-400">/3 mo</span></div>
+          <ul class="mt-5 space-y-2 text-sm text-gray-300 flex-1">
+            <li class="flex items-center gap-2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>All monthly +</li>
+            <li class="flex items-center gap-2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>1 PT session/week</li>
+            <li class="flex items-center gap-2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Nutrition starter kit</li>
+          </ul>
+          <a href="tel:08697087642" class="mt-6 w-full text-center btn-emerald py-3 rounded-xl font-bold shadow-lg shadow-emerald-600/30 hover:scale-[1.02] transition-all">Join Park Gym</a>
+        </div>
+
+        <!-- Annual -->
+        <div class="glass-card rounded-3xl p-7 flex flex-col border border-emerald-500/20">
+          <h4 class="text-xl font-semibold text-white">Annual</h4>
+          <div class="mt-2 text-3xl font-extrabold text-emerald">₹14,499 <span class="text-sm font-light text-gray-400">/yr</span></div>
+          <ul class="mt-5 space-y-2 text-sm text-gray-300 flex-1">
+            <li class="flex items-center gap-2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>All quarterly +</li>
+            <li class="flex items-center gap-2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>2 PT sessions/week</li>
+            <li class="flex items-center gap-2"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>Exclusive challenges</li>
+          </ul>
+          <a href="tel:08697087642" class="mt-6 w-full text-center bg-emerald-soft border border-emerald-500/30 py-3 rounded-xl font-semibold text-white hover:bg-emerald-600 hover:text-black transition-all">Join Park Gym</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer id="contact" class="mt-16 pt-8 border-t border-emerald-500/20 text-sm text-gray-400 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div>
+        <span class="text-white font-bold text-base">Park Gymnasium</span>
+        <address class="not-italic mt-2 leading-relaxed text-xs sm:text-sm">
+          53, within, 33, Jitendranath Lahiri Rd,<br>
+          opposite to Meghna Apartment, Lahiri park,<br>
+          Serampore, West Bengal 712201
+        </address>
+        <span class="inline-block mt-2 text-emerald text-xs font-medium border border-emerald-500/30 px-3 py-1 rounded-full">📍 Opposite Meghna Apartment</span>
+      </div>
+      <div>
+        <span class="text-white font-semibold">Contact</span>
+        <a href="tel:08697087642" class="block mt-1 text-emerald hover:underline text-sm font-medium">08697087642</a>
+        <a href="https://wa.me/918697087642?text=Hi%20Park%20Gymnasium%2C%20I%20want%20to%20know%20more%20about%20membership" target="_blank" class="block mt-1 text-green-400 hover:underline text-sm font-medium flex items-center gap-1">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          WhatsApp
+        </a>
+        <span class="block text-xs mt-1 opacity-60">📞 tap to call or message</span>
+        <div class="mt-3 flex gap-3">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v8"/><path d="M8 12h8"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="1.5"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+        </div>
+      </div>
+      <div class="sm:text-right">
+        <span class="text-white font-semibold">Visit</span>
+        <p class="mt-1 text-xs">Mon–Sat: 5:00 AM – 11:00 PM<br>Sunday: 7:00 AM – 9:00 PM</p>
+        <p class="mt-3 text-xs opacity-60">© 2026 Park Gymnasium. All rights reserved.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- tiny JS for smoothness -->
+  <script>
+    (function() {
+      console.log('Park Gymnasium · Emerald Edition · 91+ Google Reviews');
+    })();
+  </script>
+</body>
+</html>
